@@ -1,1 +1,63 @@
 /*  your css code here. If applicable */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #a05ddd;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: Arial, sans-serif;
+}
+
+#buttons {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 45px;
+}
+
+.btn,
+.stop {
+  width: 180px;
+  height: 95px;
+
+  border: none;
+  border-radius: 6px;
+
+  background-color: #69359c;
+  color: white;
+
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.btn:hover,
+.stop:hover {
+  background-color: #582b84;
+}
+
+@media (max-width: 1200px) {
+  #buttons {
+    gap: 20px;
+  }
+
+  .btn,
+  .stop {
+    width: 150px;
+  }
+}
+
+@media (max-width: 900px) {
+  #buttons {
+    flex-wrap: wrap;
+    padding: 20px;
+  }
+}
